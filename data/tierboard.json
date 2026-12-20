@@ -24,5 +24,31 @@
       ]
     },
     "points": 18
+  },
+  {
+    "id": 1509521148117778542,
+    "name": "HT2 skywars",
+    "avatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+    "region": "AS",
+    "color": "#a855f7",
+    "tiers": {
+      "Skywars": "HT2"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 2,
+          "gamemode": "Skywars",
+          "tier": "HT2",
+          "score": "0-0",
+          "testerId": 1509521148117778542,
+          "testerName": "HT2 skywars",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "he beats iamnotdream(rizzwiked),so what can you expect",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "points": 16
   }
 ]
