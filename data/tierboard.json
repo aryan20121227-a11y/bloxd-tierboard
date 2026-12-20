@@ -50,5 +50,31 @@
       ]
     },
     "points": 16
+  },
+  {
+    "id": 1514311721907388595,
+    "name": "Airo_blade",
+    "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
+    "region": "EU",
+    "color": "#06b6d4",
+    "tiers": {
+      "Hole": "LT4"
+    },
+    "modeDetails": {
+      "Hole": [
+        {
+          "id": 3,
+          "gamemode": "Hole",
+          "tier": "LT4",
+          "score": "3-0",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs defence is weak",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "points": 6
   }
 ]
