@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1369903556550721606,
+    "name": "\ud835\udd7d\ud835\udd86\ud835\udd95\ud835\udd99\ud835\udd94\ud835\udd97",
+    "avatar": "https://cdn.discordapp.com/avatars/1369903556550721606/c9a7792e8d48e0c3c01f1455589fedd0.png?size=1024",
+    "region": "AS",
+    "color": "#f59e0b",
+    "tiers": {
+      "Sword": "LT1"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 1,
+          "gamemode": "Sword",
+          "tier": "LT1",
+          "score": "0-0",
+          "testerId": 1369903556550721606,
+          "testerName": "\ud835\udd7d\ud835\udd86\ud835\udd95\ud835\udd99\ud835\udd94\ud835\udd97",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1369903556550721606/c9a7792e8d48e0c3c01f1455589fedd0.png?size=1024",
+          "comment": "testing the website",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "points": 18
+  }
+]
