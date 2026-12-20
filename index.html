@@ -187,7 +187,7 @@
                     Live Competitive Rankings
                 </div>
                 <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" id="viewTitle">Overall Rankings</h1>
-                <p class="text-sm text-slate-400 mt-1" id="viewSubtitle">Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, SkyWars, BedWars, and UHC.</p>
+                <p class="text-sm text-slate-400 mt-1" id="viewSubtitle">Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, Skywars, Bedwars, and UHC.</p>
             </div>
 
             <div class="glass-surface flex items-center gap-2 bg-bgCard border border-borderSubtle rounded-xl px-3.5 py-2 w-fit">
@@ -263,13 +263,13 @@
             'Sword': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/></svg>`,
             'Enchanted Sword': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="M19 3v4"/><path d="M21 5h-4"/><path d="M5 17v2"/><path d="M6 18H4"/></svg>`,
             'Hole': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
-            'SkyWars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`,
-            'BedWars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>`,
+            'Skywars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`,
+            'Bedwars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>`,
             'UHC': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>`
         };
 
-        const GAMEMODES = ['Overall', 'Sword', 'Enchanted Sword', 'Hole', 'SkyWars', 'BedWars', 'UHC'];
-        const MODES_ONLY = ['Sword', 'Enchanted Sword', 'Hole', 'SkyWars', 'BedWars', 'UHC'];
+        const GAMEMODES = ['Overall', 'Sword', 'Enchanted Sword', 'Hole', 'Skywars', 'Bedwars', 'UHC'];
+        const MODES_ONLY = ['Sword', 'Enchanted Sword', 'Hole', 'Skywars', 'Bedwars', 'UHC'];
 
         const TIER_POINTS = {
             'HT1': 20, 'LT1': 18,
@@ -374,7 +374,7 @@
             const subEl = document.getElementById('viewSubtitle');
             if (mode === 'Overall') {
                 titleEl.textContent = 'Overall Rankings';
-                subEl.textContent = 'Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, SkyWars, BedWars, and UHC.';
+                subEl.textContent = 'Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, Skywars, Bedwars, and UHC.';
             } else {
                 titleEl.textContent = `${mode} Tierboard`;
                 subEl.textContent = `Tier 1 to Tier 5 competitive rankings for Bloxd.io ${mode}.`;
