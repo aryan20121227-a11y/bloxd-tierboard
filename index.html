@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bloxd Tierboard - Competitive PvP Tierlist</title>
     <link rel="icon" type="image/png" href="./tier-board-icon-1024.png">
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -121,7 +119,6 @@
                 animation: none;
             }
         }
-        /* Custom scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
             height: 8px;
@@ -136,7 +133,6 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #334155;
         }
-        /* Subtle tier column glows */
         .tier-col-1 { box-shadow: 0 0 24px -6px rgba(245, 158, 11, 0.22); }
         .tier-col-2 { box-shadow: 0 0 24px -6px rgba(168, 85, 247, 0.22); }
         .tier-col-3 { box-shadow: 0 0 24px -6px rgba(16, 185, 129, 0.20); }
@@ -152,10 +148,8 @@
         <span class="ambient-orb ambient-orb-cyan"></span>
     </div>
 
-    <!-- Header / Navigation Bar -->
     <header class="sticky top-0 z-40 bg-[#09090b]/75 backdrop-blur-md border-b border-borderSubtle">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3 sm:gap-6">
-            <!-- Brand Logo -->
             <a href="#" onclick="switchMode('Overall'); return false;" class="flex items-center gap-2.5 shrink-0 group">
                 <img src="./tier-board-icon-1024.png" alt="" class="w-9 h-9 rounded-xl object-cover shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
                 <div class="flex flex-col leading-none">
@@ -164,7 +158,6 @@
                 </div>
             </a>
 
-            <!-- Right Controls: Search Bar + Discord CTA -->
             <div class="flex items-center gap-2.5 sm:gap-3 flex-1 justify-end max-w-md">
                 <div class="relative flex-1 max-w-[240px] sm:max-w-xs">
                     <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -185,10 +178,8 @@
         </div>
     </header>
 
-    <!-- Main Content -->
     <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-6">
 
-        <!-- Title & Region Filter -->
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
                 <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-400 text-xs font-mono mb-2.5">
@@ -196,35 +187,27 @@
                     Live Competitive Rankings
                 </div>
                 <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" id="viewTitle">Overall Rankings</h1>
-                <p class="text-sm text-slate-400 mt-1" id="viewSubtitle">Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, Skywars, Bedwars, and UHC.</p>
+                <p class="text-sm text-slate-400 mt-1" id="viewSubtitle">Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, SkyWars, BedWars, and UHC.</p>
             </div>
 
-            <!-- Region Filter -->
-            <div class="flex flex-wrap items-center gap-3">
-                <div class="glass-surface flex items-center gap-2 bg-bgCard border border-borderSubtle rounded-xl px-3.5 py-2 w-fit">
-                    <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>
-                    </svg>
-                    <label for="regionFilter" class="text-xs text-slate-400 font-medium">Region:</label>
-                    <select id="regionFilter" class="bg-transparent text-sm text-white font-semibold focus:outline-none cursor-pointer">
-                        <option value="ALL" class="bg-bgCard text-white">All Regions</option>
-                        <option value="NA" class="bg-bgCard text-white">NA</option>
-                        <option value="EU" class="bg-bgCard text-white">EU</option>
-                        <option value="AS" class="bg-bgCard text-white">AS</option>
-                        <option value="OC" class="bg-bgCard text-white">OC</option>
-                        <option value="SA" class="bg-bgCard text-white">SA</option>
-                        <option value="AF" class="bg-bgCard text-white">AF</option>
-                    </select>
-                </div>
-                <button type="button" id="openBlacklistButton" onclick="openBlacklistModal()"
-                    class="glass-surface inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-sm font-semibold text-rose-200 hover:text-white">
-                    <span>See blacklisted players</span>
-                    <span class="rounded-md bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-mono uppercase tracking-wide text-rose-300">Demo</span>
-                </button>
+            <div class="glass-surface flex items-center gap-2 bg-bgCard border border-borderSubtle rounded-xl px-3.5 py-2 w-fit">
+                <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>
+                </svg>
+                <label for="regionFilter" class="text-xs text-slate-400 font-medium">Region:</label>
+                <select id="regionFilter" class="bg-transparent text-sm text-white font-semibold focus:outline-none cursor-pointer">
+                    <option value="ALL" class="bg-bgCard text-white">All Regions</option>
+                    <option value="NA" class="bg-bgCard text-white">NA</option>
+                    <option value="EU" class="bg-bgCard text-white">EU</option>
+                    <option value="AS" class="bg-bgCard text-white">AS</option>
+                    <option value="AU" class="bg-bgCard text-white">AU</option>
+                    <option value="OC" class="bg-bgCard text-white">OC</option>
+                    <option value="SA" class="bg-bgCard text-white">SA</option>
+                    <option value="AF" class="bg-bgCard text-white">AF</option>
+                </select>
             </div>
         </div>
 
-        <!-- Discord Call-to-Action Banner -->
         <div class="glass-surface rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg">
             <div class="flex items-center gap-3.5">
                 <div class="w-11 h-11 rounded-xl bg-[#5865F2]/15 border border-[#5865F2]/30 flex items-center justify-center shrink-0">
@@ -246,19 +229,15 @@
             </a>
         </div>
 
-        <!-- Gamemode Filter Tabs -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-2 border-b border-borderSubtle" id="gamemodeTabs">
-            <!-- Populated by JS -->
-        </div>
-
-        <!-- Leaderboard / Tierboard Container -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-2 border-b border-borderSubtle" id="gamemodeTabs"></div>
         <div id="viewContainer" class="min-h-[420px]">
-            <!-- Populated by JS -->
+            <div class="glass-surface rounded-2xl p-12 text-center text-sm font-mono text-slate-400">
+                Loading live tierboard stats...
+            </div>
         </div>
 
     </main>
 
-    <!-- Minimalist Footer (Brand + Discord link only) -->
     <footer class="border-t border-borderSubtle bg-transparent mt-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div class="flex items-center gap-2">
@@ -274,63 +253,24 @@
         </div>
     </footer>
 
-    <!-- Player Profile Modal -->
     <div id="playerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
-        <div class="glass-surface rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl" id="playerModalContent">
-            <!-- Populated by JS -->
-        </div>
-    </div>
-
-    <div id="blacklistModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4"
-        role="dialog" aria-modal="true" aria-labelledby="blacklistTitle" aria-describedby="blacklistNotice">
-        <section class="glass-surface w-full max-w-lg max-h-[85vh] overflow-y-auto rounded-2xl shadow-2xl">
-            <div class="flex items-start justify-between gap-4 border-b border-white/10 p-5 sm:p-6">
-                <div>
-                    <div class="mb-2 inline-flex items-center rounded-md bg-rose-500/15 px-2 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-rose-300">Demo data</div>
-                    <h2 id="blacklistTitle" class="text-xl font-extrabold text-white">Blacklisted players</h2>
-                </div>
-                <button type="button" onclick="closeBlacklistModal()" aria-label="Close blacklist"
-                    class="rounded-lg p-1.5 text-slate-300 transition-colors hover:bg-slate-800 hover:text-white">
-                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-                    </svg>
-                </button>
-            </div>
-            <div class="p-5 sm:p-6">
-                <p id="blacklistNotice" class="mb-4 text-sm leading-relaxed text-slate-300">
-                    Demo only: these randomly generated names are fictional placeholders and do not represent real players or allegations.
-                </p>
-                <ul id="blacklistPlayers" class="grid grid-cols-1 gap-2 sm:grid-cols-2" aria-label="Fictional demo player names"></ul>
-            </div>
-        </section>
+        <div class="glass-surface rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl" id="playerModalContent"></div>
     </div>
 
     <script>
-        // --- Custom Inline SVG Icons for Gamemodes ---
         const MODE_ICONS = {
             'Overall': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>`,
             'Sword': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/></svg>`,
             'Enchanted Sword': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="M19 3v4"/><path d="M21 5h-4"/><path d="M5 17v2"/><path d="M6 18H4"/></svg>`,
             'Hole': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
-            'Skywars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`,
-            'Bedwars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>`,
+            'SkyWars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`,
+            'BedWars': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>`,
             'UHC': `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>`
         };
 
-        const GAMEMODES = ['Overall', 'Sword', 'Enchanted Sword', 'Hole', 'Skywars', 'Bedwars', 'UHC'];
-        const MODES_ONLY = ['Sword', 'Enchanted Sword', 'Hole', 'Skywars', 'Bedwars', 'UHC'];
-        const DEMO_BLACKLIST = [
-            'PixelMoth_27',
-            'CobaltSprout',
-            'MapleOrbit',
-            'QuietComet_8',
-            'MossyLantern',
-            'VelvetPebble',
-            'CloudyBadger',
-            'AmberPuddle_4'
-        ];
+        const GAMEMODES = ['Overall', 'Sword', 'Enchanted Sword', 'Hole', 'SkyWars', 'BedWars', 'UHC'];
+        const MODES_ONLY = ['Sword', 'Enchanted Sword', 'Hole', 'SkyWars', 'BedWars', 'UHC'];
 
-        // Point values for each sub-tier
         const TIER_POINTS = {
             'HT1': 20, 'LT1': 18,
             'HT2': 16, 'LT2': 14,
@@ -339,36 +279,28 @@
             'HT5': 4,  'LT5': 2
         };
 
-        // Pre-populated realistic Bloxd.io player data
-        const PLAYERS = [
-            { name: 'VortexBloxd', region: 'NA', color: '#f59e0b', tiers: { 'Sword': 'HT1', 'Enchanted Sword': 'HT1', 'Hole': 'LT1', 'Skywars': 'HT1', 'Bedwars': 'HT1' } },
-            { name: 'KairoPvP', region: 'EU', color: '#a855f7', tiers: { 'Sword': 'HT1', 'Enchanted Sword': 'LT1', 'Hole': 'HT1', 'Skywars': 'HT1', 'Bedwars': 'LT1' } },
-            { name: 'ShadowStride', region: 'NA', color: '#06b6d4', tiers: { 'Sword': 'LT1', 'Enchanted Sword': 'HT1', 'Hole': 'HT2', 'Skywars': 'LT1', 'Bedwars': 'HT1' } },
-            { name: 'AetherNinja', region: 'AS', color: '#ec4899', tiers: { 'Sword': 'HT2', 'Enchanted Sword': 'LT1', 'Hole': 'HT1', 'Skywars': 'HT2', 'Bedwars': 'LT1' } },
-            { name: 'FrostBite99', region: 'EU', color: '#10b981', tiers: { 'Sword': 'LT1', 'Enchanted Sword': 'HT2', 'Hole': 'HT2', 'Skywars': 'HT2', 'Bedwars': 'HT2' } },
-            { name: 'CubeMasterX', region: 'NA', color: '#3b82f6', tiers: { 'Sword': 'HT2', 'Enchanted Sword': 'HT2', 'Hole': 'LT2', 'Skywars': 'LT2', 'Bedwars': 'HT2' } },
-            { name: 'PixelRush', region: 'OC', color: '#eab308', tiers: { 'Sword': 'LT2', 'Enchanted Sword': 'LT2', 'Hole': 'HT2', 'Skywars': 'HT2', 'Bedwars': 'LT2' } },
-            { name: 'ZephClutch', region: 'EU', color: '#14b8a6', tiers: { 'Sword': 'HT3', 'Enchanted Sword': 'HT3', 'Hole': 'HT2', 'Skywars': 'LT2', 'Bedwars': 'HT3' } },
-            { name: 'BloxdGodz', region: 'AS', color: '#f43f5e', tiers: { 'Sword': 'LT2', 'Enchanted Sword': 'HT3', 'Hole': 'HT3', 'Skywars': 'HT3', 'Bedwars': 'HT3' } },
-            { name: 'LunarBridge', region: 'NA', color: '#8b5cf6', tiers: { 'Sword': 'LT3', 'Enchanted Sword': 'LT3', 'Hole': 'HT4', 'Skywars': 'HT3', 'Bedwars': 'LT1' } },
-            { name: 'IronSwordX', region: 'EU', color: '#6366f1', tiers: { 'Sword': 'HT3', 'Enchanted Sword': 'LT3', 'Hole': 'LT3', 'Skywars': 'LT3', 'Bedwars': 'HT4' } },
-            { name: 'NeonWarden', region: 'OC', color: '#22c55e', tiers: { 'Sword': 'HT4', 'Enchanted Sword': 'HT4', 'Hole': 'LT4', 'Skywars': 'HT4', 'Bedwars': 'LT4' } },
-            { name: 'CrimsonSky', region: 'AS', color: '#ef4444', tiers: { 'Sword': 'LT4', 'Enchanted Sword': 'LT4', 'Hole': 'HT4', 'Skywars': 'LT4', 'Bedwars': 'HT4' } },
-            { name: 'StealthBlock', region: 'NA', color: '#64748b', tiers: { 'Sword': 'HT5', 'Enchanted Sword': 'LT5', 'Hole': 'LT5', 'Skywars': 'LT4', 'Bedwars': 'HT5' } },
-            { name: 'VoidWalker_0', region: 'EU', color: '#475569', tiers: { 'Sword': 'LT5', 'Enchanted Sword': 'HT5', 'Hole': 'HT5', 'Skywars': 'HT5', 'Bedwars': 'LT5' } },
-            { name: 'AndesClutch', region: 'SA', color: '#f97316', tiers: { 'Sword': 'HT2', 'Enchanted Sword': 'LT2', 'Hole': 'HT3', 'Skywars': 'HT2', 'Bedwars': 'LT2' } },
-            { name: 'PampaPvP', region: 'SA', color: '#84cc16', tiers: { 'Sword': 'LT3', 'Enchanted Sword': 'HT3', 'Hole': 'LT2', 'Skywars': 'HT3', 'Bedwars': 'HT4' } },
-            { name: 'SavannaStrike', region: 'AF', color: '#e11d48', tiers: { 'Sword': 'HT2', 'Enchanted Sword': 'HT3', 'Hole': 'LT2', 'Skywars': 'HT3', 'Bedwars': 'HT2' } },
-            { name: 'CapeClutch', region: 'AF', color: '#0ea5e9', tiers: { 'Sword': 'LT3', 'Enchanted Sword': 'HT4', 'Hole': 'HT3', 'Skywars': 'LT2', 'Bedwars': 'HT3' } }
-        ];
-
-        // App State
+        let PLAYERS = [];
         let activeMode = 'Overall';
         let searchQuery = '';
         let activeRegion = 'ALL';
 
+        async function loadPlayersData() {
+            try {
+                const res = await fetch(`./data/tierboard.json?t=${Date.now()}`, { cache: 'no-store' });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                PLAYERS = Array.isArray(data) ? data : [];
+            } catch (err) {
+                console.error('Failed to load tierboard.json:', err);
+                PLAYERS = [];
+            }
+            renderTabs();
+            renderContent();
+        }
+
         function getTotalPoints(player) {
-            return Object.values(player.tiers).reduce((sum, t) => sum + (TIER_POINTS[t] || 0), 0);
+            if (typeof player.points === 'number') return player.points;
+            return Object.values(player.tiers || {}).reduce((sum, t) => sum + (TIER_POINTS[t] || 0), 0);
         }
 
         function getOverallRank(playerName) {
@@ -376,7 +308,6 @@
             return sorted.findIndex(p => p.name === playerName) + 1;
         }
 
-        // Exact requested tier badge color palette
         function getTierBadgeClasses(tier) {
             switch (tier) {
                 case 'HT1': return 'bg-amber-500/20 text-amber-400 border-amber-500/50';
@@ -393,18 +324,24 @@
             }
         }
 
-        // Stylized Avatar Badge
         function createAvatar(player, size = 34) {
-            const initials = player.name.slice(0, 2).toUpperCase();
-            return `
+            const initials = (player.name || 'P').slice(0, 2).toUpperCase();
+            const color = player.color || '#f59e0b';
+            const fallback = `
                 <div class="shrink-0 rounded-lg flex items-center justify-center font-mono font-extrabold text-white border border-white/15 shadow-inner"
-                     style="width:${size}px; height:${size}px; background: linear-gradient(135deg, ${player.color}, #0b0e14); font-size:${Math.floor(size * 0.38)}px;">
+                     style="width:${size}px; height:${size}px; background: linear-gradient(135deg, ${color}, #0b0e14); font-size:${Math.floor(size * 0.38)}px;">
                     ${initials}
                 </div>
             `;
+            if (!player.avatar) return fallback;
+            return `
+                <img src="${player.avatar}" alt="${player.name}"
+                     class="shrink-0 rounded-lg object-cover border border-white/15 shadow-inner"
+                     style="width:${size}px; height:${size}px;"
+                     onerror="this.outerHTML=${JSON.stringify(fallback)}">
+            `;
         }
 
-        // Render Gamemode Tabs
         function renderTabs() {
             const container = document.getElementById('gamemodeTabs');
             container.innerHTML = GAMEMODES.map(mode => {
@@ -429,7 +366,7 @@
             const subEl = document.getElementById('viewSubtitle');
             if (mode === 'Overall') {
                 titleEl.textContent = 'Overall Rankings';
-                subEl.textContent = 'Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, Skywars, Bedwars, and UHC.';
+                subEl.textContent = 'Official leaderboard combining verified tiers across Sword, Enchanted Sword, Hole, SkyWars, BedWars, and UHC.';
             } else {
                 titleEl.textContent = `${mode} Tierboard`;
                 subEl.textContent = `Tier 1 to Tier 5 competitive rankings for Bloxd.io ${mode}.`;
@@ -440,8 +377,8 @@
 
         function getFilteredPlayers() {
             return PLAYERS.filter(p => {
-                const matchesSearch = p.name.toLowerCase().includes(searchQuery.toLowerCase());
-                const matchesRegion = activeRegion === 'ALL' || p.region === activeRegion;
+                const matchesSearch = (p.name || '').toLowerCase().includes(searchQuery.toLowerCase());
+                const matchesRegion = activeRegion === 'ALL' || (p.region || '').toUpperCase() === activeRegion;
                 return matchesSearch && matchesRegion;
             });
         }
@@ -472,12 +409,12 @@
                             if (!player) return '<div></div>';
                             const style = rankStyles[rank];
                             return `
-                                <button type="button" onclick="openPlayerModal('${player.name}')"
+                                <button type="button" onclick="openPlayerModal('${player.name.replace(/'/g, "\\'")}')"
                                     class="group flex min-w-0 flex-col items-center justify-end rounded-xl border p-3 text-center transition-colors hover:bg-bgCardHover sm:p-4 ${style.card}">
                                     <span class="mb-2 rounded-full px-2.5 py-1 text-[10px] font-black font-mono ${style.badge}">#${rank}</span>
                                     ${createAvatar(player, 38)}
                                     <span class="mt-2 w-full truncate text-xs font-extrabold text-white transition-colors group-hover:text-amber-300 sm:text-sm">${player.name}</span>
-                                    <span class="mt-1 text-[10px] font-mono text-slate-400">${player.region}</span>
+                                    <span class="mt-1 text-[10px] font-mono text-slate-400">${player.region || 'NA'}</span>
                                     <span class="mt-2 text-xs font-bold ${style.accent}">${getStat(player)}</span>
                                 </button>
                             `;
@@ -493,7 +430,6 @@
             `;
         }
 
-        // Render Overall Table or Individual Gamemode 5-Column Tierboard
         function renderContent() {
             const container = document.getElementById('viewContainer');
             const filtered = getFilteredPlayers();
@@ -525,24 +461,25 @@
                                                           rank === 2 ? 'text-slate-200 font-extrabold text-base' :
                                                           rank === 3 ? 'text-orange-400 font-extrabold text-base' :
                                                           'text-slate-400 font-mono font-semibold';
+                                        const tiers = p.tiers || {};
                                         return `
-                                            <tr onclick="openPlayerModal('${p.name}')" class="hover:bg-bgCardHover cursor-pointer transition-colors group">
+                                            <tr onclick="openPlayerModal('${p.name.replace(/'/g, "\\'")}')" class="hover:bg-bgCardHover cursor-pointer transition-colors group">
                                                 <td class="py-3.5 px-4 text-center ${rankStyle}">#${rank}</td>
                                                 <td class="py-3.5 px-4">
                                                     <div class="flex items-center gap-3">
                                                         ${createAvatar(p, 36)}
                                                         <div class="flex items-center gap-2">
                                                             <span class="font-bold text-white group-hover:text-amber-400 transition-colors">${p.name}</span>
-                                                            <span class="px-1.5 py-0.5 rounded bg-slate-800/90 border border-slate-700 text-[10px] font-mono text-slate-300">${p.region}</span>
+                                                            <span class="px-1.5 py-0.5 rounded bg-slate-800/90 border border-slate-700 text-[10px] font-mono text-slate-300">${p.region || 'NA'}</span>
                                                         </div>
                                                     </div>
                                                 </td>
                                                 <td class="py-3.5 px-4 text-center font-mono font-bold text-amber-400">${pts}</td>
                                                 ${MODES_ONLY.map(m => {
-                                                    const t = p.tiers[m] || '—';
+                                                    const t = tiers[m] || '—';
                                                     return `
                                                         <td class="py-3.5 px-3 text-center">
-                                                            <span class="inline-block min-w-[42px] px-2 py-0.5 rounded-md border text-[11px] font-mono font-bold ${getTierBadgeClasses(p.tiers[m])}">${t}</span>
+                                                            <span class="inline-block min-w-[42px] px-2 py-0.5 rounded-md border text-[11px] font-mono font-bold ${getTierBadgeClasses(tiers[m])}">${t}</span>
                                                         </td>
                                                     `;
                                                 }).join('')}
@@ -555,10 +492,10 @@
                     </div>
                 `;
             } else {
-                // Individual Gamemode View: 5-Column Tierboard
-                const rankedByMode = filtered.filter(p => TIER_POINTS[p.tiers[activeMode]] !== undefined).sort((a, b) =>
-                    TIER_POINTS[b.tiers[activeMode]] - TIER_POINTS[a.tiers[activeMode]]
-                );
+                const rankedByMode = filtered
+                    .filter(p => p.tiers && TIER_POINTS[p.tiers[activeMode]] !== undefined)
+                    .sort((a, b) => TIER_POINTS[b.tiers[activeMode]] - TIER_POINTS[a.tiers[activeMode]]);
+
                 const tierColumns = [
                     { num: 1, title: 'TIER 1', headerClass: 'bg-amber-500/10 border-amber-500/40 text-amber-400', glow: 'tier-col-1' },
                     { num: 2, title: 'TIER 2', headerClass: 'bg-purple-500/10 border-purple-500/40 text-purple-300', glow: 'tier-col-2' },
@@ -572,7 +509,7 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
                         ${tierColumns.map(col => {
                             const playersInTier = filtered
-                                .filter(p => p.tiers[activeMode] === `HT${col.num}` || p.tiers[activeMode] === `LT${col.num}`)
+                                .filter(p => p.tiers && (p.tiers[activeMode] === `HT${col.num}` || p.tiers[activeMode] === `LT${col.num}`))
                                 .sort((a, b) => {
                                     const aIsHT = a.tiers[activeMode].startsWith('HT') ? 0 : 1;
                                     const bIsHT = b.tiers[activeMode].startsWith('HT') ? 0 : 1;
@@ -591,13 +528,13 @@
                                             : playersInTier.map(p => {
                                                 const subTier = p.tiers[activeMode];
                                                 return `
-                                                    <div onclick="openPlayerModal('${p.name}')"
+                                                    <div onclick="openPlayerModal('${p.name.replace(/'/g, "\\'")}')"
                                                         class="glass-surface rounded-xl p-2.5 flex items-center justify-between gap-2 cursor-pointer transition-all group">
                                                         <div class="flex items-center gap-2.5 min-w-0">
                                                             ${createAvatar(p, 30)}
                                                             <div class="min-w-0">
                                                                 <div class="text-xs font-bold text-white truncate group-hover:text-amber-400 transition-colors">${p.name}</div>
-                                                                <div class="text-[10px] font-mono text-slate-400">${p.region}</div>
+                                                                <div class="text-[10px] font-mono text-slate-400">${p.region || 'NA'}</div>
                                                             </div>
                                                         </div>
                                                         <span class="px-1.5 py-0.5 rounded border text-[10px] font-mono font-bold shrink-0 ${getTierBadgeClasses(subTier)}">${subTier}</span>
@@ -618,17 +555,17 @@
             return `
                 <div class="glass-surface rounded-2xl p-12 text-center">
                     <h3 class="text-white font-bold text-lg">No players found</h3>
-                    <p class="text-sm text-slate-400 mt-1">Try a different username or region filter.</p>
+                    <p class="text-sm text-slate-400 mt-1">No verified test results match your current filter yet.</p>
                 </div>
             `;
         }
 
-        // Player Profile Modal
         function openPlayerModal(name) {
             const p = PLAYERS.find(pl => pl.name === name);
             if (!p) return;
             const totalPts = getTotalPoints(p);
             const overallRank = getOverallRank(p.name);
+            const tiers = p.tiers || {};
 
             const modal = document.getElementById('playerModal');
             const content = document.getElementById('playerModalContent');
@@ -639,7 +576,7 @@
                         <div>
                             <div class="flex items-center gap-2.5 flex-wrap">
                                 <h2 class="text-2xl font-extrabold text-white">${p.name}</h2>
-                                <span class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-xs font-mono text-slate-300">${p.region}</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-xs font-mono text-slate-300">${p.region || 'NA'}</span>
                             </div>
                             <div class="flex items-center gap-4 mt-2 text-xs font-mono">
                                 <span class="text-slate-400">Overall Rank: <strong class="text-white text-sm">#${overallRank}</strong></span>
@@ -658,14 +595,14 @@
                         <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">Gamemode Tier Breakdown</h4>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             ${MODES_ONLY.map(m => {
-                                const t = p.tiers[m] || '—';
+                                const t = tiers[m] || '—';
                                 return `
                                     <div class="glass-surface rounded-xl p-3.5 flex items-center justify-between">
                                         <div class="flex items-center gap-2.5 text-slate-200 font-semibold text-sm">
                                             <span class="text-slate-400">${MODE_ICONS[m]}</span>
                                             <span>${m}</span>
                                         </div>
-                                        <span class="px-2.5 py-1 rounded-md border text-xs font-mono font-bold ${getTierBadgeClasses(p.tiers[m])}">${t}</span>
+                                        <span class="px-2.5 py-1 rounded-md border text-xs font-mono font-bold ${getTierBadgeClasses(tiers[m])}">${t}</span>
                                     </div>
                                 `;
                             }).join('')}
@@ -689,29 +626,6 @@
             modal.classList.remove('flex');
         }
 
-        function openBlacklistModal() {
-            const list = document.getElementById('blacklistPlayers');
-            list.replaceChildren(...DEMO_BLACKLIST.map(name => {
-                const item = document.createElement('li');
-                item.className = 'glass-surface rounded-xl px-3.5 py-3 font-mono text-sm font-semibold text-slate-200';
-                item.textContent = name;
-                return item;
-            }));
-
-            const modal = document.getElementById('blacklistModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            modal.querySelector('button').focus();
-        }
-
-        function closeBlacklistModal() {
-            const modal = document.getElementById('blacklistModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.getElementById('openBlacklistButton').focus();
-        }
-
-        // Event Listeners
         document.getElementById('searchInput').addEventListener('input', (e) => {
             searchQuery = e.target.value;
             renderContent();
@@ -723,19 +637,9 @@
         document.getElementById('playerModal').addEventListener('click', (e) => {
             if (e.target.id === 'playerModal') closePlayerModal();
         });
-        document.getElementById('blacklistModal').addEventListener('click', (e) => {
-            if (e.target.id === 'blacklistModal') closeBlacklistModal();
-        });
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && !document.getElementById('blacklistModal').classList.contains('hidden')) {
-                closeBlacklistModal();
-            }
-        });
 
-        // Init
         window.onload = () => {
-            renderTabs();
-            renderContent();
+            loadPlayersData();
         };
     </script>
 </body>
