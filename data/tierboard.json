@@ -26,6 +26,32 @@
     "points": 18
   },
   {
+    "id": 1428315501607518238,
+    "name": "iam",
+    "avatar": "https://cdn.discordapp.com/avatars/1428315501607518238/a1c5b5f1d941bfa8ab479ad60a536dfe.png?size=1024",
+    "region": "AS",
+    "color": "#eab308",
+    "tiers": {
+      "Skywars": "LT1"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 7,
+          "gamemode": "Skywars",
+          "tier": "LT1",
+          "score": "5-2",
+          "testerId": 1509521148117778542,
+          "testerName": "HT2 skywars",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "ggs good pvp but it woudlve been 5-2 or even better but when i was gonna go to kill him in when he ran to base i got lagged back but ur rlly good",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "points": 18
+  },
+  {
     "id": 1509521148117778542,
     "name": "HT2 skywars",
     "avatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
