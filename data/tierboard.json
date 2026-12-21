@@ -76,5 +76,31 @@
       ]
     },
     "points": 6
+  },
+  {
+    "id": 1206958831058559008,
+    "name": "Akar",
+    "avatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+    "region": "AS",
+    "color": "#ec4899",
+    "tiers": {
+      "Skywars": "LT4"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 4,
+          "gamemode": "Skywars",
+          "tier": "LT4",
+          "score": "5-0",
+          "testerId": 1509521148117778542,
+          "testerName": "HT2 skywars",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "not bad you did well going to mid and u did pressure me well but u couldnt beat me if i potted, ggs",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "points": 6
   }
 ]
