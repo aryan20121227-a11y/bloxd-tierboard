@@ -128,5 +128,31 @@
       ]
     },
     "points": 6
+  },
+  {
+    "id": 1558490862831272011,
+    "name": "p",
+    "avatar": "https://cdn.discordapp.com/avatars/1558490862831272011/fbfc580b78d6cedb078ba198f93998bc.png?size=1024",
+    "region": "EU",
+    "color": "#3b82f6",
+    "tiers": {
+      "Skywars": "LT5"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 6,
+          "gamemode": "Skywars",
+          "tier": "LT5",
+          "score": "2-1",
+          "testerId": 1509521148117778542,
+          "testerName": "HT2 skywars",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "this guy attacked me when my game froze and killed me also he won 2 rounds cuz he was sword agroing i wouldve destroyed his ass get better kid also i made it 2-1 cuz first round i was overly stacked and ts loser attacked me even tho i wasnt even moving",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "points": 2
   }
 ]
