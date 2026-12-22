@@ -23,7 +23,8 @@
         }
       ]
     },
-    "points": 18
+    "points": 18,
+    "username": "goatraptorian"
   },
   {
     "id": 1428315501607518238,
@@ -49,11 +50,12 @@
         }
       ]
     },
-    "points": 18
+    "points": 18,
+    "username": "iamnotamtnthemnot"
   },
   {
     "id": 1509521148117778542,
-    "name": "HT2 skywars",
+    "name": "cxde_fr",
     "avatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
     "region": "AS",
     "color": "#a855f7",
@@ -75,7 +77,8 @@
         }
       ]
     },
-    "points": 16
+    "points": 16,
+    "username": "cxde_fr_60721"
   },
   {
     "id": 1514311721907388595,
@@ -101,7 +104,8 @@
         }
       ]
     },
-    "points": 6
+    "points": 6,
+    "username": "airo_blade"
   },
   {
     "id": 1206958831058559008,
@@ -127,7 +131,8 @@
         }
       ]
     },
-    "points": 6
+    "points": 6,
+    "username": "x_akar"
   },
   {
     "id": 1535457491037458534,
@@ -153,6 +158,7 @@
         }
       ]
     },
-    "points": 6
+    "points": 6,
+    "username": "dreamnightmare7"
   }
 ]
