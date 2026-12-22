@@ -298,6 +298,12 @@
                 .replace(/"/g, '&quot;');
         }
 
+        function formatDiscordHandle(player) {
+            const raw = (player && (player.username || player.discordUsername)) || '';
+            const cleaned = String(raw).trim().replace(/^@+/, '');
+            return cleaned ? `@${cleaned}` : '';
+        }
+
         async function loadPlayersData() {
             try {
                 const res = await fetch(`./data/tierboard.json?t=${Date.now()}`, { cache: 'no-store' });
@@ -384,8 +390,11 @@
         }
 
         function getFilteredPlayers() {
+            const q = searchQuery.trim().toLowerCase();
             return PLAYERS.filter(p => {
-                const matchesSearch = (p.name || '').toLowerCase().includes(searchQuery.toLowerCase());
+                const nameMatch = (p.name || '').toLowerCase().includes(q);
+                const userMatch = formatDiscordHandle(p).toLowerCase().includes(q);
+                const matchesSearch = !q || nameMatch || userMatch;
                 const matchesRegion = activeRegion === 'ALL' || (p.region || '').toUpperCase() === activeRegion;
                 return matchesSearch && matchesRegion;
             });
@@ -417,12 +426,14 @@
                             if (!player) return '<div></div>';
                             const style = rankStyles[rank];
                             const key = String(player.id || player.name);
+                            const handle = formatDiscordHandle(player);
                             return `
                                 <button type="button" onclick="openPlayerModal('${escapeJsStr(key)}')"
                                     class="group flex min-w-0 flex-col items-center justify-end rounded-xl border p-3 text-center transition-colors hover:bg-bgCardHover sm:p-4 ${style.card}">
                                     <span class="mb-2 rounded-full px-2.5 py-1 text-[10px] font-black font-mono ${style.badge}">#${rank}</span>
                                     ${createAvatar(player, 38)}
                                     <span class="mt-2 w-full truncate text-xs font-extrabold text-white transition-colors group-hover:text-amber-300 sm:text-sm">${escapeHtml(player.name)}</span>
+                                    ${handle ? `<span class="w-full truncate text-[10px] font-mono text-slate-400">${escapeHtml(handle)}</span>` : ''}
                                     <span class="mt-1 text-[10px] font-mono text-slate-400">${escapeHtml(player.region || 'NA')}</span>
                                     <span class="mt-2 text-xs font-bold ${style.accent}">${escapeHtml(getStat(player))}</span>
                                 </button>
@@ -472,15 +483,19 @@
                                                           'text-slate-400 font-mono font-semibold';
                                         const tiers = p.tiers || {};
                                         const key = String(p.id || p.name);
+                                        const handle = formatDiscordHandle(p);
                                         return `
                                             <tr onclick="openPlayerModal('${escapeJsStr(key)}')" class="hover:bg-bgCardHover cursor-pointer transition-colors group">
                                                 <td class="py-3.5 px-4 text-center ${rankStyle}">#${rank}</td>
                                                 <td class="py-3.5 px-4">
                                                     <div class="flex items-center gap-3">
                                                         ${createAvatar(p, 36)}
-                                                        <div class="flex items-center gap-2">
-                                                            <span class="font-bold text-white group-hover:text-amber-400 transition-colors">${escapeHtml(p.name)}</span>
-                                                            <span class="px-1.5 py-0.5 rounded bg-slate-800/90 border border-slate-700 text-[10px] font-mono text-slate-300">${escapeHtml(p.region || 'NA')}</span>
+                                                        <div class="min-w-0">
+                                                            <div class="flex items-center gap-2 flex-wrap">
+                                                                <span class="font-bold text-white group-hover:text-amber-400 transition-colors">${escapeHtml(p.name)}</span>
+                                                                <span class="px-1.5 py-0.5 rounded bg-slate-800/90 border border-slate-700 text-[10px] font-mono text-slate-300">${escapeHtml(p.region || 'NA')}</span>
+                                                            </div>
+                                                            ${handle ? `<div class="text-[11px] font-mono text-slate-400 truncate">${escapeHtml(handle)}</div>` : ''}
                                                         </div>
                                                     </div>
                                                 </td>
@@ -538,6 +553,7 @@
                                             : playersInTier.map(p => {
                                                 const subTier = p.tiers[activeMode];
                                                 const key = String(p.id || p.name);
+                                                const handle = formatDiscordHandle(p);
                                                 return `
                                                     <div onclick="openPlayerModal('${escapeJsStr(key)}')"
                                                         class="glass-surface rounded-xl p-2.5 flex items-center justify-between gap-2 cursor-pointer transition-all group">
@@ -545,7 +561,7 @@
                                                             ${createAvatar(p, 30)}
                                                             <div class="min-w-0">
                                                                 <div class="text-xs font-bold text-white truncate group-hover:text-amber-400 transition-colors">${escapeHtml(p.name)}</div>
-                                                                <div class="text-[10px] font-mono text-slate-400">${escapeHtml(p.region || 'NA')}</div>
+                                                                <div class="text-[10px] font-mono text-slate-400 truncate">${handle ? `${escapeHtml(handle)} · ` : ''}${escapeHtml(p.region || 'NA')}</div>
                                                             </div>
                                                         </div>
                                                         <span class="px-1.5 py-0.5 rounded border text-[10px] font-mono font-bold shrink-0 ${getTierBadgeClasses(subTier)}">${escapeHtml(subTier)}</span>
@@ -614,6 +630,7 @@
             const overallRank = getOverallRank(p);
             const tiers = p.tiers || {};
             const modeDetails = p.modeDetails || {};
+            const handle = formatDiscordHandle(p);
             const content = document.getElementById('playerModalContent');
 
             const modeTabs = ['ALL', ...MODES_ONLY];
@@ -640,6 +657,7 @@
                                 <h2 class="text-2xl font-extrabold text-white">${escapeHtml(p.name)}</h2>
                                 <span class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-xs font-mono text-slate-300">${escapeHtml(p.region || 'NA')}</span>
                             </div>
+                            ${handle ? `<div class="text-xs font-mono text-slate-400 mt-0.5">${escapeHtml(handle)}</div>` : ''}
                             <div class="flex items-center gap-4 mt-2 text-xs font-mono">
                                 <span class="text-slate-400">Overall Rank: <strong class="text-white text-sm">#${escapeHtml(String(overallRank))}</strong></span>
                                 <span class="text-slate-400">Total Points: <strong class="text-amber-400 text-sm">${totalPts}</strong></span>
