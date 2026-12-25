@@ -5,7 +5,7 @@
     "username": "cxde_fr_60721",
     "avatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
     "region": "AS",
-    "color": "#a855f7",
+    "color": "#10b981",
     "tiers": {
       "Skywars": "HT2",
       "Hole": "HT5"
@@ -46,9 +46,9 @@
     "id": 1369903556550721606,
     "name": "\ud835\udd7d\ud835\udd86\ud835\udd95\ud835\udd99\ud835\udd94\ud835\udd97",
     "username": "goatraptorian",
-    "avatar": "https://cdn.discordapp.com/avatars/1369903556550721606/c9a7792e8d48e0c3c01f1455589fedd0.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1369903556550721606/64310b7d96b6fe4c2ff8523cd932368b.png?size=1024",
     "region": "AS",
-    "color": "#f59e0b",
+    "color": "#a855f7",
     "tiers": {
       "Sword": "LT1"
     },
@@ -62,7 +62,7 @@
           "testerId": 1369903556550721606,
           "testerName": "\ud835\udd7d\ud835\udd86\ud835\udd95\ud835\udd99\ud835\udd94\ud835\udd97",
           "testerUsername": "goatraptorian",
-          "testerAvatar": "https://cdn.discordapp.com/avatars/1369903556550721606/c9a7792e8d48e0c3c01f1455589fedd0.png?size=1024",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1369903556550721606/64310b7d96b6fe4c2ff8523cd932368b.png?size=1024",
           "comment": "testing the website",
           "date": "2026-12-20"
         }
@@ -99,40 +99,12 @@
     "points": 18
   },
   {
-    "id": 1514311721907388595,
-    "name": "Airo_blade",
-    "username": "airo_blade",
-    "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
-    "region": "EU",
-    "color": "#06b6d4",
-    "tiers": {
-      "Hole": "LT4"
-    },
-    "modeDetails": {
-      "Hole": [
-        {
-          "id": 3,
-          "gamemode": "Hole",
-          "tier": "LT4",
-          "score": "3-0",
-          "testerId": 1206958831058559008,
-          "testerName": "Akar",
-          "testerUsername": "x_akar",
-          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
-          "comment": "ggs defence is weak",
-          "date": "2026-12-20"
-        }
-      ]
-    },
-    "points": 6
-  },
-  {
     "id": 1206958831058559008,
     "name": "Akar",
     "username": "x_akar",
     "avatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
     "region": "AS",
-    "color": "#ec4899",
+    "color": "#f59e0b",
     "tiers": {
       "Skywars": "LT4"
     },
@@ -156,11 +128,11 @@
   },
   {
     "id": 1535457491037458534,
-    "name": "DarkNightX7",
-    "username": "dreamnightmare7",
+    "name": "DreamNightmare7",
+    "username": "",
     "avatar": "https://cdn.discordapp.com/avatars/1535457491037458534/af6854024888e780b275538beceb902f.png?size=1024",
     "region": "AU",
-    "color": "#10b981",
+    "color": "#06b6d4",
     "tiers": {
       "Skywars": "LT4"
     },
@@ -183,12 +155,40 @@
     "points": 6
   },
   {
+    "id": 1514311721907388595,
+    "name": "Airo_blade",
+    "username": "airo_blade",
+    "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
+    "region": "EU",
+    "color": "#3b82f6",
+    "tiers": {
+      "Hole": "LT4"
+    },
+    "modeDetails": {
+      "Hole": [
+        {
+          "id": 3,
+          "gamemode": "Hole",
+          "tier": "LT4",
+          "score": "3-0",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs defence is weak",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "points": 6
+  },
+  {
     "id": 1558490862831272011,
     "name": "ligkpan",
     "username": "ligkpan1",
-    "avatar": "https://cdn.discordapp.com/avatars/1558490862831272011/fbfc580b78d6cedb078ba198f93998bc.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1558490862831272011/2ff5fb62876e8dc3cc0caac27e3f1cde.png?size=1024",
     "region": "EU",
-    "color": "#3b82f6",
+    "color": "#ec4899",
     "tiers": {
       "Skywars": "LT5"
     },
