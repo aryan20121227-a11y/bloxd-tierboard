@@ -7,8 +7,7 @@
     "region": "AS",
     "color": "#f59e0b",
     "tiers": {
-      "Skywars": "LT4",
-      "Sword": "LT2"
+      "Skywars": "LT4"
     },
     "modeDetails": {
       "Skywars": [
@@ -40,7 +39,7 @@
         }
       ]
     },
-    "points": 20
+    "points": 3
   },
   {
     "id": 1509521148117778542,
