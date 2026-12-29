@@ -177,10 +177,22 @@
     "region": "EU",
     "color": "#a855f7",
     "tiers": {
-      "Sword": "HT3"
+      "Sword": "LT3"
     },
     "modeDetails": {
       "Sword": [
+        {
+          "id": 12,
+          "gamemode": "Sword",
+          "tier": "LT3",
+          "score": "20,26,36,20,40",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "he was saying for retest again so here it is.",
+          "date": "2026-12-29"
+        },
         {
           "id": 11,
           "gamemode": "Sword",
@@ -195,7 +207,7 @@
         }
       ]
     },
-    "points": 12
+    "points": 10
   },
   {
     "id": 1535457491037458534,
