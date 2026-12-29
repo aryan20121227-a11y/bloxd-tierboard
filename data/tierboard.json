@@ -116,6 +116,34 @@
     "points": 20
   },
   {
+    "id": 1369903556550721606,
+    "name": "\ud835\udd7d\ud835\udd86\ud835\udd95\ud835\udd99\ud835\udd94\ud835\udd97",
+    "username": "goatraptorian",
+    "avatar": "https://cdn.discordapp.com/avatars/1369903556550721606/64310b7d96b6fe4c2ff8523cd932368b.png?size=1024",
+    "region": "AS",
+    "color": "#ec4899",
+    "tiers": {
+      "Sword": "LT1"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 1,
+          "gamemode": "Sword",
+          "tier": "LT1",
+          "score": "0-0",
+          "testerId": 1369903556550721606,
+          "testerName": "\ud835\udd7d\ud835\udd86\ud835\udd95\ud835\udd99\ud835\udd94\ud835\udd97",
+          "testerUsername": "goatraptorian",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1369903556550721606/64310b7d96b6fe4c2ff8523cd932368b.png?size=1024",
+          "comment": "testing the website",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "points": 18
+  },
+  {
     "id": 1428315501607518238,
     "name": "iam",
     "username": "iamnotamtnthemnot",
