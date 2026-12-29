@@ -119,7 +119,7 @@
     "username": "iamnotamtnthemnot",
     "avatar": "https://cdn.discordapp.com/avatars/1428315501607518238/a1c5b5f1d941bfa8ab479ad60a536dfe.png?size=1024",
     "region": "AS",
-    "color": "#eab308",
+    "color": "#14b8a6",
     "tiers": {
       "Skywars": "LT1"
     },
@@ -140,6 +140,34 @@
       ]
     },
     "points": 18
+  },
+  {
+    "id": 1307227172779458612,
+    "name": "\ud835\udce1\ud835\udcf8\ud835\udd02\ud835\udcea\ud835\udcf5\ud835\udcee\ud835\udcee",
+    "username": "royalee2",
+    "avatar": "https://cdn.discordapp.com/avatars/1307227172779458612/1eecbf03ba5a8cb595abffbd677ccb94.png?size=1024",
+    "region": "AF",
+    "color": "#eab308",
+    "tiers": {
+      "Sword": "LT2"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 10,
+          "gamemode": "Sword",
+          "tier": "LT2",
+          "score": "-10,-8,36,20,20,-20,-8,10,-10",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "points": 14
   },
   {
     "id": 1535457491037458534,
