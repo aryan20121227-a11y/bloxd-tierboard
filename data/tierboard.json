@@ -1,34 +1,5 @@
 [
   {
-    "id": 812535554502950912,
-    "name": "DK1ng",
-    "username": "itz_bloxd_dk1ng",
-    "avatar": "https://cdn.discordapp.com/avatars/812535554502950912/b2355bfd4c7e5d8c69992c8556f18273.png?size=1024",
-    "region": "AS",
-    "color": "#f59e0b",
-    "tiers": {
-      "Bedwars": "LT3",
-      "Sword": "HT3"
-    },
-    "modeDetails": {
-      "Sword": [
-        {
-          "id": 13,
-          "gamemode": "Sword",
-          "tier": "HT3",
-          "score": "10,10,50,-10,50,-10,30 ( 5-2 )",
-          "testerId": 1206958831058559008,
-          "testerName": "Akar",
-          "testerUsername": "x_akar",
-          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
-          "comment": "ggs",
-          "date": "2026-12-29"
-        }
-      ]
-    },
-    "points": 22
-  },
-  {
     "id": 1206958831058559008,
     "name": "Akar",
     "username": "x_akar",
@@ -36,6 +7,7 @@
     "region": "AS",
     "color": "#a855f7",
     "tiers": {
+      "Bedwars": "LT4",
       "Skywars": "LT4",
       "Sword": "LT2"
     },
@@ -69,7 +41,36 @@
         }
       ]
     },
-    "points": 20
+    "points": 26
+  },
+  {
+    "id": 812535554502950912,
+    "name": "DK1ng",
+    "username": "itz_bloxd_dk1ng",
+    "avatar": "https://cdn.discordapp.com/avatars/812535554502950912/b2355bfd4c7e5d8c69992c8556f18273.png?size=1024",
+    "region": "AS",
+    "color": "#f59e0b",
+    "tiers": {
+      "Bedwars": "LT3",
+      "Sword": "HT3"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 13,
+          "gamemode": "Sword",
+          "tier": "HT3",
+          "score": "10,10,50,-10,50,-10,30 ( 5-2 )",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "points": 22
   },
   {
     "id": 1509521148117778542,
