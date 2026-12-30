@@ -1,7 +1,7 @@
 [
   {
     "id": 1206958831058559008,
-    "name": "Akar",
+    "name": "x_akar",
     "username": "x_akar",
     "avatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
     "region": "AS",
@@ -19,7 +19,7 @@
           "tier": "HT3",
           "score": "2-5 ( he won )",
           "testerId": 1516810244452388926,
-          "testerName": "\u2551\u255a\u2563\u2551\u2551\u2551\u255a\u2563\u255a\u2563\u2554\u2563\u2554\u2563\u2551\u255a\u2563\u2550\u2563",
+          "testerName": "bloxdio_matthew",
           "testerUsername": "bloxdio_matthew",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
           "comment": "noooo D:",
@@ -31,7 +31,7 @@
           "tier": "LT4",
           "score": "5-0",
           "testerId": 1509521148117778542,
-          "testerName": "HT2 skywars",
+          "testerName": "cxde_fr_60721",
           "testerUsername": "cxde_fr_60721",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
           "comment": "not bad you did well going to mid and u did pressure me well but u couldnt beat me if i potted, ggs",
@@ -45,7 +45,7 @@
           "tier": "LT2",
           "score": "0-0",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "testing",
@@ -57,7 +57,7 @@
   },
   {
     "id": 812535554502950912,
-    "name": "DK1ng",
+    "name": "itz_bloxd_dk1ng",
     "username": "itz_bloxd_dk1ng",
     "avatar": "https://cdn.discordapp.com/avatars/812535554502950912/b2355bfd4c7e5d8c69992c8556f18273.png?size=1024",
     "region": "AS",
@@ -74,7 +74,7 @@
           "tier": "HT3",
           "score": "10,10,50,-10,50,-10,30 ( 5-2 )",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "ggs",
@@ -86,11 +86,11 @@
   },
   {
     "id": 1516810244452388926,
-    "name": "\u2551\u255a\u2563\u2551\u2551\u2551\u255a\u2563\u255a\u2563\u2554\u2563\u2554\u2563\u2551\u255a\u2563\u2550\u2563",
+    "name": "bloxdio_matthew",
     "username": "bloxdio_matthew",
     "avatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
     "region": "AS",
-    "color": "#eab308",
+    "color": "#ec4899",
     "tiers": {
       "Skywars": "LT3",
       "Sword": "HT3"
@@ -103,7 +103,7 @@
           "tier": "HT3",
           "score": "5-3 ( 30,30,8,-14,40,-16,-4,20 )",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "ggs",
@@ -115,7 +115,7 @@
           "tier": "HT3",
           "score": "30,30,8,-14,40,-16,-4,20 ( 5-3 )",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "ggs",
@@ -127,7 +127,7 @@
           "tier": "HT3",
           "score": "30,30,8,-14,40,-16,-4,20 ( 5-3 )",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "ggs",
@@ -139,11 +139,11 @@
   },
   {
     "id": 1509521148117778542,
-    "name": "cxde_fr",
+    "name": "cxde_fr_60721",
     "username": "cxde_fr_60721",
     "avatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
     "region": "AS",
-    "color": "#10b981",
+    "color": "#14b8a6",
     "tiers": {
       "Skywars": "HT2",
       "Hole": "HT5"
@@ -156,7 +156,7 @@
           "tier": "HT2",
           "score": "0-0",
           "testerId": 1509521148117778542,
-          "testerName": "HT2 skywars",
+          "testerName": "cxde_fr_60721",
           "testerUsername": "cxde_fr_60721",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
           "comment": "he beats iamnotdream(rizzwiked),so what can you expect",
@@ -170,7 +170,7 @@
           "tier": "HT5",
           "score": "3-0",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "you can reach LT4 if you tryhard and practice abit",
@@ -181,12 +181,40 @@
     "points": 20
   },
   {
+    "id": 1369903556550721606,
+    "name": "goatraptorian",
+    "username": "goatraptorian",
+    "avatar": "https://cdn.discordapp.com/avatars/1369903556550721606/64310b7d96b6fe4c2ff8523cd932368b.png?size=1024",
+    "region": "AS",
+    "color": "#ec4899",
+    "tiers": {
+      "Sword": "LT1"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 1,
+          "gamemode": "Sword",
+          "tier": "LT1",
+          "score": "0-0",
+          "testerId": 1369903556550721606,
+          "testerName": "goatraptorian",
+          "testerUsername": "goatraptorian",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1369903556550721606/64310b7d96b6fe4c2ff8523cd932368b.png?size=1024",
+          "comment": "testing the website",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "points": 18
+  },
+  {
     "id": 1514311721907388595,
-    "name": "Airo_blade",
+    "name": "airo_blade",
     "username": "airo_blade",
     "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
     "region": "EU",
-    "color": "#3b82f6",
+    "color": "#f59e0b",
     "tiers": {
       "Hole": "LT4",
       "Sword": "HT3"
@@ -199,7 +227,7 @@
           "tier": "LT4",
           "score": "3-0",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "ggs defence is weak",
@@ -213,7 +241,7 @@
           "tier": "HT3",
           "score": "1-5",
           "testerId": 1516810244452388926,
-          "testerName": "\u2551\u255a\u2563\u2551\u2551\u2551\u255a\u2563\u255a\u2563\u2554\u2563\u2554\u2563\u2551\u255a\u2563\u2550\u2563",
+          "testerName": "bloxdio_matthew",
           "testerUsername": "bloxdio_matthew",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
           "comment": "kinda sus but i believe",
@@ -224,12 +252,40 @@
     "points": 18
   },
   {
+    "id": 1428315501607518238,
+    "name": "iamnotamtnthemnot",
+    "username": "iamnotamtnthemnot",
+    "avatar": "https://cdn.discordapp.com/avatars/1428315501607518238/a1c5b5f1d941bfa8ab479ad60a536dfe.png?size=1024",
+    "region": "AS",
+    "color": "#06b6d4",
+    "tiers": {
+      "Skywars": "LT1"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 7,
+          "gamemode": "Skywars",
+          "tier": "LT1",
+          "score": "5-2",
+          "testerId": 1509521148117778542,
+          "testerName": "cxde_fr_60721",
+          "testerUsername": "cxde_fr_60721",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "ggs good pvp but it woudlve been 5-2 or even better but when i was gonna go to kill him in when he ran to base i got lagged back but ur rlly good",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "points": 18
+  },
+  {
     "id": 1307227172779458612,
-    "name": "\ud835\udce1\ud835\udcf8\ud835\udd02\ud835\udcea\ud835\udcf5\ud835\udcee\ud835\udcee",
+    "name": "royalee2",
     "username": "royalee2",
     "avatar": "https://cdn.discordapp.com/avatars/1307227172779458612/1eecbf03ba5a8cb595abffbd677ccb94.png?size=1024",
     "region": "AF",
-    "color": "#06b6d4",
+    "color": "#a855f7",
     "tiers": {
       "Sword": "LT2"
     },
@@ -241,7 +297,7 @@
           "tier": "LT2",
           "score": "-10,-8,36,20,20,-20,-8,10,-10",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "ggs",
@@ -253,11 +309,11 @@
   },
   {
     "id": 1434403505627729930,
-    "name": "plum",
+    "name": "sneaky_the_king_40518",
     "username": "sneaky_the_king_40518",
     "avatar": "https://cdn.discordapp.com/avatars/1434403505627729930/df3ac8a56219e02ef4c5af27815098dd.png?size=1024",
     "region": "AS",
-    "color": "#ec4899",
+    "color": "#3b82f6",
     "tiers": {
       "Hole": "HT3"
     },
@@ -269,7 +325,7 @@
           "tier": "HT3",
           "score": "1-4",
           "testerId": 1206958831058559008,
-          "testerName": "Akar",
+          "testerName": "x_akar",
           "testerUsername": "x_akar",
           "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
           "comment": "giving HT3 for now but you are better than HT3 for sure",
@@ -278,5 +334,101 @@
       ]
     },
     "points": 12
+  },
+  {
+    "id": 1408430857387114597,
+    "name": "kpobote4enue",
+    "username": "kpobote4enue",
+    "avatar": "https://cdn.discordapp.com/embed/avatars/3.png",
+    "region": "EU",
+    "color": "#06b6d4",
+    "tiers": {
+      "Sword": "LT3"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 12,
+          "gamemode": "Sword",
+          "tier": "LT3",
+          "score": "20,26,36,20,40",
+          "testerId": 1206958831058559008,
+          "testerName": "x_akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "he was saying for retest again so here it is.",
+          "date": "2026-12-29"
+        },
+        {
+          "id": 11,
+          "gamemode": "Sword",
+          "tier": "HT3",
+          "score": "24,16,38,-10,10,28 ( 5-1 )",
+          "testerId": 1206958831058559008,
+          "testerName": "x_akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "points": 10
+  },
+  {
+    "id": 1535457491037458534,
+    "name": "Player_1535457491037458534",
+    "username": "Player_1535457491037458534",
+    "avatar": "https://cdn.discordapp.com/avatars/1535457491037458534/af6854024888e780b275538beceb902f.png?size=1024",
+    "region": "AU",
+    "color": "#10b981",
+    "tiers": {
+      "Skywars": "LT4"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 5,
+          "gamemode": "Skywars",
+          "tier": "LT4",
+          "score": "5-0",
+          "testerId": 1509521148117778542,
+          "testerName": "cxde_fr_60721",
+          "testerUsername": "cxde_fr_60721",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "decent looting and good escaping but my sword agro got u , ggs",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "points": 6
+  },
+  {
+    "id": 1558490862831272011,
+    "name": "ligkpan1",
+    "username": "ligkpan1",
+    "avatar": "https://cdn.discordapp.com/avatars/1558490862831272011/3e6db17d60e42d2e9c34d058487557e6.png?size=1024",
+    "region": "EU",
+    "color": "#eab308",
+    "tiers": {
+      "Skywars": "LT5"
+    },
+    "modeDetails": {
+      "Skywars": [
+        {
+          "id": 6,
+          "gamemode": "Skywars",
+          "tier": "LT5",
+          "score": "2-1",
+          "testerId": 1509521148117778542,
+          "testerName": "cxde_fr_60721",
+          "testerUsername": "cxde_fr_60721",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
+          "comment": "this guy attacked me when my game froze and killed me also he won 2 rounds cuz he was sword agroing i wouldve destroyed his ass get better kid also i made it 2-1 cuz first round i was overly stacked and ts loser attacked me even tho i wasnt even moving",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "points": 2
   }
 ]
