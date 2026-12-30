@@ -74,7 +74,7 @@
   },
   {
     "id": 1516810244452388926,
-    "name": "idk ign",
+    "name": "idk his ign",
     "username": "bloxdio_matthew",
     "avatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
     "region": "AS",
@@ -85,6 +85,18 @@
     },
     "modeDetails": {
       "Sword": [
+        {
+          "id": 17,
+          "gamemode": "Sword",
+          "tier": "HT3",
+          "score": "30,30,8,-14,40,-16,-4,20 ( 5-3 )",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-30"
+        },
         {
           "id": 16,
           "gamemode": "Sword",
