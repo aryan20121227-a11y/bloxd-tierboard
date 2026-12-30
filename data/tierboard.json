@@ -78,7 +78,7 @@
     "username": "cxde_fr_60721",
     "avatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
     "region": "AS",
-    "color": "#eab308",
+    "color": "#14b8a6",
     "tiers": {
       "Skywars": "HT2",
       "Hole": "HT5"
@@ -149,7 +149,7 @@
     "username": "iamnotamtnthemnot",
     "avatar": "https://cdn.discordapp.com/avatars/1428315501607518238/a1c5b5f1d941bfa8ab479ad60a536dfe.png?size=1024",
     "region": "AS",
-    "color": "#a855f7",
+    "color": "#06b6d4",
     "tiers": {
       "Skywars": "LT1"
     },
@@ -177,7 +177,7 @@
     "username": "royalee2",
     "avatar": "https://cdn.discordapp.com/avatars/1307227172779458612/1eecbf03ba5a8cb595abffbd677ccb94.png?size=1024",
     "region": "AF",
-    "color": "#f59e0b",
+    "color": "#a855f7",
     "tiers": {
       "Sword": "LT2"
     },
@@ -198,6 +198,34 @@
       ]
     },
     "points": 14
+  },
+  {
+    "id": 1434403505627729930,
+    "name": "plum",
+    "username": "sneaky_the_king_40518",
+    "avatar": "https://cdn.discordapp.com/avatars/1434403505627729930/df3ac8a56219e02ef4c5af27815098dd.png?size=1024",
+    "region": "AS",
+    "color": "#3b82f6",
+    "tiers": {
+      "Hole": "HT3"
+    },
+    "modeDetails": {
+      "Hole": [
+        {
+          "id": 14,
+          "gamemode": "Hole",
+          "tier": "HT3",
+          "score": "1-4",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "giving HT3 for now but you are better than HT3 for sure",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "points": 12
   },
   {
     "id": 1408430857387114597,
@@ -273,7 +301,7 @@
     "username": "airo_blade",
     "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
     "region": "EU",
-    "color": "#14b8a6",
+    "color": "#f59e0b",
     "tiers": {
       "Hole": "LT4"
     },
@@ -301,7 +329,7 @@
     "username": "ligkpan1",
     "avatar": "https://cdn.discordapp.com/avatars/1558490862831272011/3e6db17d60e42d2e9c34d058487557e6.png?size=1024",
     "region": "EU",
-    "color": "#3b82f6",
+    "color": "#eab308",
     "tiers": {
       "Skywars": "LT5"
     },
