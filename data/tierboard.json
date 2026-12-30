@@ -90,7 +90,7 @@
     "username": "bloxdio_matthew",
     "avatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
     "region": "AS",
-    "color": "#3b82f6",
+    "color": "#eab308",
     "tiers": {
       "Skywars": "LT3",
       "Sword": "HT3"
@@ -179,6 +179,49 @@
       ]
     },
     "points": 20
+  },
+  {
+    "id": 1514311721907388595,
+    "name": "Airo_Blade",
+    "username": "airo_blade",
+    "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
+    "region": "EU",
+    "color": "#3b82f6",
+    "tiers": {
+      "Hole": "LT4",
+      "Sword": "HT3"
+    },
+    "modeDetails": {
+      "Hole": [
+        {
+          "id": 3,
+          "gamemode": "Hole",
+          "tier": "LT4",
+          "score": "3-0",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs defence is weak",
+          "date": "2026-12-20"
+        }
+      ],
+      "Sword": [
+        {
+          "id": 15,
+          "gamemode": "Sword",
+          "tier": "HT3",
+          "score": "1-5",
+          "testerId": 1516810244452388926,
+          "testerName": "\u2551\u255a\u2563\u2551\u2551\u2551\u255a\u2563\u255a\u2563\u2554\u2563\u2554\u2563\u2551\u255a\u2563\u2550\u2563",
+          "testerUsername": "bloxdio_matthew",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
+          "comment": "kinda sus but i believe",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "points": 18
   },
   {
     "id": 1307227172779458612,
