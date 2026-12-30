@@ -144,6 +144,49 @@
     "points": 18
   },
   {
+    "id": 1514311721907388595,
+    "name": "Airo_blade",
+    "username": "airo_blade",
+    "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
+    "region": "EU",
+    "color": "#f59e0b",
+    "tiers": {
+      "Hole": "LT4",
+      "Sword": "HT3"
+    },
+    "modeDetails": {
+      "Hole": [
+        {
+          "id": 3,
+          "gamemode": "Hole",
+          "tier": "LT4",
+          "score": "3-0",
+          "testerId": 1206958831058559008,
+          "testerName": "Akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs defence is weak",
+          "date": "2026-12-20"
+        }
+      ],
+      "Sword": [
+        {
+          "id": 15,
+          "gamemode": "Sword",
+          "tier": "HT3",
+          "score": "1-5",
+          "testerId": 1516810244452388926,
+          "testerName": "\u2551\u255a\u2563\u2551\u2551\u2551\u255a\u2563\u255a\u2563\u2554\u2563\u2554\u2563\u2551\u255a\u2563\u2550\u2563",
+          "testerUsername": "bloxdio_matthew",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
+          "comment": "kinda sus but i believe",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "points": 18
+  },
+  {
     "id": 1428315501607518238,
     "name": "iam",
     "username": "iamnotamtnthemnot",
@@ -290,34 +333,6 @@
           "testerAvatar": "https://cdn.discordapp.com/avatars/1509521148117778542/67f743abe26e5e3474f93a3c86f11f14.png?size=1024",
           "comment": "decent looting and good escaping but my sword agro got u , ggs",
           "date": "2026-12-21"
-        }
-      ]
-    },
-    "points": 6
-  },
-  {
-    "id": 1514311721907388595,
-    "name": "Airo_blade",
-    "username": "airo_blade",
-    "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
-    "region": "EU",
-    "color": "#f59e0b",
-    "tiers": {
-      "Hole": "LT4"
-    },
-    "modeDetails": {
-      "Hole": [
-        {
-          "id": 3,
-          "gamemode": "Hole",
-          "tier": "LT4",
-          "score": "3-0",
-          "testerId": 1206958831058559008,
-          "testerName": "Akar",
-          "testerUsername": "x_akar",
-          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
-          "comment": "ggs defence is weak",
-          "date": "2026-12-20"
         }
       ]
     },
