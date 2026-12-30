@@ -8,11 +8,23 @@
     "color": "#a855f7",
     "tiers": {
       "Bedwars": "LT4",
-      "Skywars": "LT4",
+      "Skywars": "HT3",
       "Sword": "LT2"
     },
     "modeDetails": {
       "Skywars": [
+        {
+          "id": 18,
+          "gamemode": "Skywars",
+          "tier": "HT3",
+          "score": "2-5 ( he won )",
+          "testerId": 1516810244452388926,
+          "testerName": "\u2551\u255a\u2563\u2551\u2551\u2551\u255a\u2563\u255a\u2563\u2554\u2563\u2554\u2563\u2551\u255a\u2563\u2550\u2563",
+          "testerUsername": "bloxdio_matthew",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
+          "comment": "noooo D:",
+          "date": "2026-12-30"
+        },
         {
           "id": 4,
           "gamemode": "Skywars",
@@ -41,7 +53,7 @@
         }
       ]
     },
-    "points": 26
+    "points": 32
   },
   {
     "id": 812535554502950912,
