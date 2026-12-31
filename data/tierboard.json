@@ -427,6 +427,18 @@
     "modeDetails": {
       "Sword": [
         {
+          "id": 28,
+          "gamemode": "Sword",
+          "tier": "LT3",
+          "score": "24.8",
+          "testerId": 1514311721907388595,
+          "testerName": "airo_blade",
+          "testerUsername": "airo_blade",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
+          "comment": "gg",
+          "date": "2026-12-31"
+        },
+        {
           "id": 27,
           "gamemode": "Sword",
           "tier": "LT3",
