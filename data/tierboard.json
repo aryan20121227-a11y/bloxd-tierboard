@@ -223,6 +223,18 @@
       ],
       "Sword": [
         {
+          "id": 29,
+          "gamemode": "Sword",
+          "tier": "LT2",
+          "score": "0-0",
+          "testerId": 1206958831058559008,
+          "testerName": "x_akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "testing a function",
+          "date": "2026-12-31"
+        },
+        {
           "id": 25,
           "gamemode": "Sword",
           "tier": "LT2",
@@ -496,8 +508,8 @@
   },
   {
     "id": 1535457491037458534,
-    "name": "dreamnightmare7",
-    "username": "dreamnightmare7",
+    "name": "Player_1535457491037458534",
+    "username": "Player_1535457491037458534",
     "avatar": "https://cdn.discordapp.com/avatars/1535457491037458534/af6854024888e780b275538beceb902f.png?size=1024",
     "region": "AU",
     "color": "#10b981",
