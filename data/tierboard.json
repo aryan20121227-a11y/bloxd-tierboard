@@ -400,6 +400,18 @@
     "modeDetails": {
       "Sword": [
         {
+          "id": 24,
+          "gamemode": "Sword",
+          "tier": "HT4",
+          "score": "5-2 ( 70,10,20,40,20 )",
+          "testerId": 1206958831058559008,
+          "testerName": "x_akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-31"
+        },
+        {
           "id": 23,
           "gamemode": "Sword",
           "tier": "HT4",
