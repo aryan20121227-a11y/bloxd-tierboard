@@ -9,6 +9,7 @@
     "tiers": {
       "Bedwars": "LT4",
       "Skywars": "HT3",
+      "Hole": "LT2",
       "Sword": "LT2"
     },
     "modeDetails": {
@@ -51,9 +52,23 @@
           "comment": "testing",
           "date": "2026-12-28"
         }
+      ],
+      "Hole": [
+        {
+          "id": 26,
+          "gamemode": "Hole",
+          "tier": "LT2",
+          "score": "1-5",
+          "testerId": 1434403505627729930,
+          "testerName": "sneaky_the_king_40518",
+          "testerUsername": "sneaky_the_king_40518",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1434403505627729930/df3ac8a56219e02ef4c5af27815098dd.png?size=1024",
+          "comment": "gg",
+          "date": "2026-12-31"
+        }
       ]
     },
-    "points": 32
+    "points": 46
   },
   {
     "id": 812535554502950912,
