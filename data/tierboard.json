@@ -416,6 +416,34 @@
     "points": 6
   },
   {
+    "id": 1445460211379994814,
+    "name": "akshat20121125",
+    "username": "akshat20121125",
+    "avatar": "https://cdn.discordapp.com/avatars/1445460211379994814/572da6b2df8efce062d693a2fdb95e2d.png?size=1024",
+    "region": "AS",
+    "color": "#10b981",
+    "tiers": {
+      "Hole": "HT5"
+    },
+    "modeDetails": {
+      "Hole": [
+        {
+          "id": 21,
+          "gamemode": "Hole",
+          "tier": "HT5",
+          "score": "3-0",
+          "testerId": 1206958831058559008,
+          "testerName": "x_akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "points": 4
+  },
+  {
     "id": 1558490862831272011,
     "name": "ligkpan1",
     "username": "ligkpan1",
