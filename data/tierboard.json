@@ -90,7 +90,7 @@
     "username": "bloxdio_matthew",
     "avatar": "https://cdn.discordapp.com/avatars/1516810244452388926/add93a73d3934b1cf65402442bad11d3.png?size=1024",
     "region": "AS",
-    "color": "#ec4899",
+    "color": "#10b981",
     "tiers": {
       "Skywars": "LT3",
       "Sword": "HT3"
@@ -186,7 +186,7 @@
     "username": "airo_blade",
     "avatar": "https://cdn.discordapp.com/avatars/1514311721907388595/e364588f2f4cfbd008d55f65f4f4ee02.png?size=1024",
     "region": "EU",
-    "color": "#f59e0b",
+    "color": "#a855f7",
     "tiers": {
       "Hole": "LT4",
       "Sword": "LT2"
@@ -269,7 +269,7 @@
     "username": "iamnotamtnthemnot",
     "avatar": "https://cdn.discordapp.com/avatars/1428315501607518238/a1c5b5f1d941bfa8ab479ad60a536dfe.png?size=1024",
     "region": "AS",
-    "color": "#06b6d4",
+    "color": "#ec4899",
     "tiers": {
       "Skywars": "LT1"
     },
@@ -297,7 +297,7 @@
     "username": "royalee2",
     "avatar": "https://cdn.discordapp.com/avatars/1307227172779458612/1eecbf03ba5a8cb595abffbd677ccb94.png?size=1024",
     "region": "AF",
-    "color": "#a855f7",
+    "color": "#06b6d4",
     "tiers": {
       "Sword": "LT2"
     },
@@ -388,6 +388,34 @@
     "points": 10
   },
   {
+    "id": 1432750533650809009,
+    "name": "itz_fact",
+    "username": "itz_fact",
+    "avatar": "https://cdn.discordapp.com/avatars/1432750533650809009/838ad5f23f448a607be7a55ac469c695.png?size=1024",
+    "region": "AS",
+    "color": "#f59e0b",
+    "tiers": {
+      "Sword": "HT4"
+    },
+    "modeDetails": {
+      "Sword": [
+        {
+          "id": 23,
+          "gamemode": "Sword",
+          "tier": "HT4",
+          "score": "5-0 ( 70,10,20,40,20 )",
+          "testerId": 1206958831058559008,
+          "testerName": "x_akar",
+          "testerUsername": "x_akar",
+          "testerAvatar": "https://cdn.discordapp.com/avatars/1206958831058559008/1cd8b380b1f63b331f38713f790583aa.png?size=1024",
+          "comment": "ggs",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "points": 8
+  },
+  {
     "id": 1535457491037458534,
     "name": "Player_1535457491037458534",
     "username": "Player_1535457491037458534",
@@ -421,7 +449,7 @@
     "username": "akshat20121125",
     "avatar": "https://cdn.discordapp.com/avatars/1445460211379994814/572da6b2df8efce062d693a2fdb95e2d.png?size=1024",
     "region": "AS",
-    "color": "#10b981",
+    "color": "#3b82f6",
     "tiers": {
       "Hole": "HT5"
     },
